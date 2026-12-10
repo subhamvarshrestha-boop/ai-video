@@ -1,0 +1,30 @@
+# OS & editor files
+.DS_Store
+._*
+Thumbs.db
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies & caches
+node_modules/
+.venv/
+.remotion-tmp/
+__pycache__/
+*.pyc
+*.pyo
+
+# Rendered videos & build outputs
+*.mp4
+*.mov
+*.mkv
+shorts-studio/out/
+shorts-studio/backup/
+
+# Raw/intermediate audio stems under shorts-studio/shorts/
+# (Final render assets in shorts-studio/public/ remain tracked)
+shorts-studio/shorts/**/*.wav
+shorts-studio/shorts/**/*.mp3
+shorts-studio/shorts/**/*.m4a
